@@ -5,6 +5,11 @@
   <img src="assets/project-overview.svg" alt="web traffic analytics project overview" width="100%">
 </p>
 
+
+<p align="center">
+  <img src="assets/project-overview.svg" alt="web traffic analytics project overview" width="100%">
+</p>
+
 An exploratory Python project analyzing website sessions, engagement, traffic sources, device behavior and conversion outcomes.
 
 ## Business questions
