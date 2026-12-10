@@ -1,15 +1,6 @@
 # Web Traffic Analytics
 
-
-<p align="center">
-  <img src="assets/project-overview.svg" alt="web traffic analytics project overview" width="100%">
-</p>
-
-
-<p align="center">
-  <img src="assets/project-overview.svg" alt="web traffic analytics project overview" width="100%">
-</p>
-
+![web traffic analytics project overview](https://raw.githubusercontent.com/chaituuu007/web-traffic-analytics/main/assets/project-overview.svg)
 An exploratory Python project analyzing website sessions, engagement, traffic sources, device behavior and conversion outcomes.
 
 ## Business questions
