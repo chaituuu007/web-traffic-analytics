@@ -1,88 +1,61 @@
 # Web Traffic Analytics
 
-> Web traffic, user engagement and conversion funnel analysis using Python.
+An exploratory Python project analyzing website sessions, engagement, traffic sources, device behavior and conversion outcomes.
 
-## 📊 Project Overview
+## Business questions
 
-This project analyzes website traffic data to understand user engagement, traffic-source performance, conversion behavior, and potential drop-off points.
+- What is the observed bounce rate?
+- How long do sessions last on average?
+- How many pages are viewed per session?
+- Which traffic sources show conversions in the sample?
+- How does device type relate to engagement?
+- Where might the conversion journey lose visitors?
 
-## 🎯 Objectives
-
-- Calculate bounce rate
-- Calculate average session duration
-- Analyze pageviews per session
-- Compare traffic sources
-- Calculate conversion rate
-- Identify pages associated with non-conversion
-- Analyze device performance
-- Provide actionable business recommendations
-
-## 🛠️ Tools & Technologies
+## Tools
 
 - Python
-- Pandas
-- NumPy
+- Pandas and NumPy
 - Matplotlib
 - Jupyter Notebook
-- GitHub
 
-## 📈 Key Metrics
+## Reported sample metrics
 
 | Metric | Result |
 |---|---:|
 | Sessions | 10 |
-| Total Pageviews | 34 |
-| Bounce Rate | 30% |
-| Average Session Duration | 170.5 sec |
-| Average Pageviews/Session | 3.4 |
-| Conversion Rate | 50% |
-| Engaged Sessions | 70% |
+| Total pageviews | 34 |
+| Bounce rate | 30% |
+| Average session duration | 170.5 seconds |
+| Average pageviews per session | 3.4 |
+| Conversion rate | 50% |
+| Engaged sessions | 70% |
 
-## 🔍 Key Findings
+These metrics are the reported outputs for the small sample included with this project. They are not industry benchmarks.
 
-### Traffic Sources
+## Observations
 
-Google Ads and Google Search achieved the highest observed conversion rates in this sample.
+- Google Ads and Google Search had the highest observed conversion rates in the sample.
+- Mobile sessions showed a higher observed bounce rate than desktop sessions.
+- Some content-page sessions did not convert.
+- Pricing and contact-page visitors showed engagement without a recorded conversion.
 
-### User Engagement
+## Suggested actions
 
-The overall bounce rate was 30%, with an average session duration of 170.5 seconds.
+1. Review mobile landing-page usability.
+2. Examine the journey from content pages to conversion pages.
+3. Test clearer calls to action.
+4. Track more sessions over a longer period.
+5. Compare channels only after collecting a sufficiently large sample.
 
-### Device Performance
+## Dataset limitation
 
-Mobile sessions showed a higher bounce rate than desktop sessions in the sample.
+The project contains only 10 sessions. Percentages and channel comparisons are therefore highly sensitive to individual observations and should be treated as illustrative, not statistically generalizable. A larger dataset and consistent event tracking are needed before making business decisions.
 
-### Drop-off Analysis
+## Repository files
 
-Some content pages generated non-converting sessions, while pricing and contact pages had engaged visitors without conversions.
+See the notebook, sample CSV and report files in this repository for the analysis artifacts.
 
-## 📊 Visualizations
+## Author
 
-The project includes:
-
-- Conversion rate by traffic source
-- Bounce rate by traffic source
-- Session conversion funnel
-- Device performance analysis
-
-## 💡 Business Recommendations
-
-1. Improve mobile landing-page experience.
-2. Investigate high-performing acquisition channels.
-3. Improve CTAs on content pages.
-4. Review pricing and contact-page conversion journeys.
-5. Implement sequential funnel event tracking.
-
-## ⚠️ Dataset Limitation
-
-This analysis uses a small sample of 10 sessions. Therefore, the observed percentages should be treated as directional rather than statistically generalizable.
-
-A larger historical dataset should be used for robust business decisions.
-
-## 👨‍💻 Author
-
-**Yalamanchili Chaitanya**
-
-B.Tech CSE | Aspiring Data Analyst
-
+Yalamanchili Chaitanya — B.Tech student and aspiring Data Analyst.
 GitHub: [@chaituuu007](https://github.com/chaituuu007)
